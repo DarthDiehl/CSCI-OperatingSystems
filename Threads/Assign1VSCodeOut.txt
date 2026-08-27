@@ -1,0 +1,680 @@
+PS C:\Users\baidi\eclipse-workspace\Threads> ^C
+PS C:\Users\baidi\eclipse-workspace\Threads> 
+PS C:\Users\baidi\eclipse-workspace\Threads>  c:; cd 'c:\Users\baidi\eclipse-workspace\Threads'; & 'C:\Program Files\Java\jdk-25.0.2\bin\java.exe' '-XX:+ShowCodeDetailsInExceptionMessages' '--module-path' 'C:\Users\baidi\eclipse-workspace\Threads\bin' '-m' 'Threads/Assign1.Assignment1' 
+IIABCDEI   1 2 3 5 2 1 0 2 7I21,32,   41 53
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Reveal: BRHV
+Reveal: BRHV
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Expose: ABCDEI IEQJFM
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Expose: ABCDEI IEQJFM
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Reveal: BRHV
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 0 11 20 32 32 21 12 0
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 11 0 9 21 20 9 0 12
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 20 9 0 12 11 0 9 21
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+Extract: 32 21 12 0 0 11 20 32
+IIHGRTYU   5 8 9 6 2 2 9 3 8I121,73       127 99
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Expose: HGRTYU CKJZUN
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Expose: HGRTYU CKJZUN
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Reveal: LRRV
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+I88 88  88,  86IIMNBQTR
+Record is invalid
+IIYGCXYZPQWMNM   7 2 9 6 5 8  9 4 5I153, 65, 112, 15
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Reveal: FNXT
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Reveal: FNXT
+Reveal: FNXT
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Expose: YGCXYZPQWMNM QIQSQMXIXKZM
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 0 88 41 138 138 50 97 0
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 88 0 47 50 41 47 0 97
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 41 47 0 97 88 0 47 50
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+Extract: 138 50 97 0 0 88 41 138
+I128 200, 172, 212   IIMNBQTR
+Record is invalid
+IHKGRTYU   5 8 9 6 2 2 9 3 8I  121,73           127 99
+Record is invalid
+I158 176  198,  0  IIJJQTRJJ  2  8  5  1  9  5
+Record is invalid
+IILMUBBV   5 8 9 6 2 2 9 3 8I    221,173           200 199
+Record is invalid
+I132, 200, 1 1IIMNBQTR 1 2 9 8 2 1 7 7 7
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Reveal: ETXD
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Extract: 0 68 131 131 131 199 0 0
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Expose: MNBQTR VTAZBA
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 68 0 199 199 131 199 0 0
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 68 0 199 199
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+Extract: 131 199 0 0 0 68 131 131
+IIGTCDSI  2 2 9 6 3 4 9 3 8     I121,73           127 99
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Expose: GTCDSI QXXKAP
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Expose: GTCDSI QXXKAP
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+IIAFUINM   1 2 1 6 6 8 1 3 1     I121,73           127 99
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Reveal: LRRV
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Extract: 0 0 0 0
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Extract: 0 48 6 22 22 26 28 0
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Expose: AFUINM EIJUOH
+Extract: 48 0 54 26 6 54 0 28
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Expose: AFUINM EIJUOH
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 48 0 54 26 6 54 0 28
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 6 54 0 28 48 0 54 26
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+Extract: 22 26 28 0 0 48 6 22
+PS C:\Users\baidi\eclipse-workspace\Threads> 
